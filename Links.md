@@ -1,4 +1,4 @@
-Links to diffrent pages can be given by using href attribute of <a></a> Tags
+Links can be given by using href attribute of <a></a> Tags
 
 Ex: <a href ="link" ></a>
 
